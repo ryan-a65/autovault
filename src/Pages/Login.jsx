@@ -79,7 +79,7 @@ function Login() {
       });
       navigate("/");
     } catch {
-      Swal.fire("Server Error", "Unable to reach JSON Server on port 3000.", "error");
+      Swal.fire("Server Error", "Unable to connect to the dealership server. Please try again.", "error");
     }
   };
 
@@ -137,7 +137,7 @@ function Login() {
       });
       navigate("/");
     } catch {
-      Swal.fire("Server Error", "Unable to reach JSON Server on port 3000.", "error");
+      Swal.fire("Server Error", "Unable to connect to the dealership server. Please try again.", "error");
     }
   };
 
