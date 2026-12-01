@@ -1,0 +1,463 @@
+{
+  "cars": [
+    {
+      "id": "1",
+      "title": "Mahindra XUV700 AX7L AWD",
+      "brand": "Mahindra",
+      "year": 2023,
+      "price": 1945000,
+      "category": "SUV",
+      "fuelType": "Petrol",
+      "transmission": "6-Speed Automatic AWD",
+      "mileage": "18,400 km",
+      "horsepower": 197,
+      "color": "Everest White",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/2023_Mahindra_XUV700_AX7L_front.jpg?width=900",
+      "description": "Single-owner, full service-history Mahindra XUV700 AX7L AWD featuring dual 10.25-inch AdrenoX screens, Level-2 ADAS, panoramic skyroof, and Sony 3D audio.",
+      "reviews": [
+        {
+          "reviewerName": "Aarav Sharma",
+          "rating": 5,
+          "comment": "Highway stability and ADAS features feel way above its price segment."
+        },
+        {
+          "reviewerName": "Neha Kulkarni",
+          "rating": 5,
+          "comment": "Super refined mStallion turbo-petrol engine and plush cabin."
+        },
+        {
+          "reviewerName": "was great",
+          "rating": 5,
+          "comment": "great overall except for high speed stability\n"
+        }
+      ],
+      "colorHex": "#f1f5f9",
+      "ownership": "1st Owner",
+      "registration": "MH-01 Mumbai",
+      "insurance": "Zero-Dep Comprehensive"
+    },
+    {
+      "id": "2",
+      "title": "Mahindra Thar Roxx AX7L 4x4",
+      "brand": "Mahindra",
+      "year": 2024,
+      "price": 1890000,
+      "category": "SUV",
+      "fuelType": "Petrol",
+      "transmission": "6-Speed Automatic 4WD",
+      "mileage": "8,200 km",
+      "horsepower": 174,
+      "color": "Everest White",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahindra_Thar_ROXX_on_rocks_(cropped).jpg?width=900",
+      "description": "Lightly driven 5-door lifestyle off-roader with company warranty active, CrawlSmart 4x4, ventilated seats, and panoramic sunroof.",
+      "reviews": [
+        {
+          "reviewerName": "Rohan Deshmukh",
+          "rating": 5,
+          "comment": "Practical 5-door family space with unstoppable off-road capability."
+        }
+      ],
+      "colorHex": "#f1f5f9",
+      "ownership": "1st Owner",
+      "registration": "KA-03 Bengaluru",
+      "insurance": "Zero-Dep Comprehensive"
+    },
+    {
+      "id": "3",
+      "title": "Tata Harrier.ev Empowered AWD",
+      "brand": "Tata Motors",
+      "year": 2024,
+      "price": 2380000,
+      "category": "Electric",
+      "fuelType": "Electric",
+      "transmission": "Single-Speed Dual-Motor AWD",
+      "mileage": "9,500 km",
+      "horsepower": 238,
+      "color": "Sunburst Orange",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Tata_Buzzard_Sport,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0651).jpg?width=900",
+      "description": "Certified pre-owned electric flagship SUV with 98% battery health, V2L charging, and 5-star Bharat NCAP safety.",
+      "reviews": [
+        {
+          "reviewerName": "Vikram Nair",
+          "rating": 5,
+          "comment": "Silent cabin, instant torque, and zero range anxiety on Mumbai-Pune runs."
+        }
+      ],
+      "colorHex": "#ea580c",
+      "ownership": "1st Owner",
+      "registration": "MH-12 Pune",
+      "insurance": "Zero-Dep Comprehensive"
+    },
+    {
+      "id": "4",
+      "title": "Tata Nexon.ev Long Range",
+      "brand": "Tata Motors",
+      "year": 2023,
+      "price": 1340000,
+      "category": "Electric",
+      "fuelType": "Electric",
+      "transmission": "Single-Speed Automatic",
+      "mileage": "19,600 km",
+      "horsepower": 143,
+      "color": "Daytona Black",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/2023_Tata_Nexon_XZA%2B_front_view.jpg?width=900",
+      "description": "Single-owner Nexon.ev Long Range with 465 km ARAI range, 12.3-inch Harman touchscreen, 360-degree camera, and active battery warranty.",
+      "reviews": [
+        {
+          "reviewerName": "Priya Menon",
+          "rating": 5,
+          "comment": "Running costs are under ₹1/km in city traffic—love the regen paddles."
+        }
+      ],
+      "colorHex": "#111827",
+      "ownership": "1st Owner",
+      "registration": "DL-04 New Delhi",
+      "insurance": "Comprehensive"
+    },
+    {
+      "id": "5",
+      "title": "Toyota Fortuner Legender 4x4",
+      "brand": "Toyota",
+      "year": 2023,
+      "price": 3890000,
+      "category": "SUV",
+      "fuelType": "Petrol",
+      "transmission": "6-Speed Sequential Automatic 4x4",
+      "mileage": "24,500 km",
+      "horsepower": 201,
+      "color": "Platinum White Pearl",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Toyota_Fortuner_4x4_Legender_(LTD)_2022.jpg?width=900",
+      "description": "Authorized Toyota service-history Fortuner Legender 4x4 with zero-dep insurance, commanding road presence, and JBL 11-speaker sound.",
+      "reviews": [
+        {
+          "reviewerName": "Karan Singhania",
+          "rating": 5,
+          "comment": "Unmatched resale value and effortless highway presence."
+        }
+      ],
+      "colorHex": "#f8fafc",
+      "ownership": "1st Owner",
+      "registration": "HR-26 Gurugram",
+      "insurance": "Zero-Dep Comprehensive"
+    },
+    {
+      "id": "6",
+      "title": "Toyota Innova Hycross ZX(O)",
+      "brand": "Toyota",
+      "year": 2023,
+      "price": 2540000,
+      "category": "SUV",
+      "fuelType": "Hybrid",
+      "transmission": "e-CVT Automatic",
+      "mileage": "21,200 km",
+      "horsepower": 184,
+      "color": "Silver Metallic",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/2023_Toyota_Innova_Zenix_2.0_HEV_Premium.jpg?width=900",
+      "description": "Well-maintained strong-hybrid MPV delivering 23.24 km/l efficiency with Ottoman captain seats and Toyota Safety Sense.",
+      "reviews": [
+        {
+          "reviewerName": "Suresh Iyer",
+          "rating": 5,
+          "comment": "20+ km/l mileage in city and lounge-like second-row comfort."
+        }
+      ],
+      "colorHex": "#94a3b8",
+      "ownership": "1st Owner",
+      "registration": "TN-09 Chennai",
+      "insurance": "Zero-Dep Comprehensive"
+    },
+    {
+      "id": "7",
+      "title": "Hyundai Creta N Line N10",
+      "brand": "Hyundai",
+      "year": 2024,
+      "price": 1725000,
+      "category": "SUV",
+      "fuelType": "Petrol",
+      "transmission": "7-Speed DCT Automatic",
+      "mileage": "11,400 km",
+      "horsepower": 158,
+      "color": "Titan Grey Matte",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/2024_Hyundai_Creta_N_Line_1.5_T-GDi_(India)_front_view.png?width=900",
+      "description": "Sport-tuned compact SUV in showroom condition with 1.5L Turbo GDi engine, twin-tip exhaust, red brake calipers, and Bose 8-speaker audio.",
+      "reviews": [
+        {
+          "reviewerName": "Ananya Verma",
+          "rating": 5,
+          "comment": "Crisp DCT shifts and sporty suspension setup for spirited drives."
+        }
+      ],
+      "colorHex": "#475569",
+      "ownership": "1st Owner",
+      "registration": "KA-05 Bengaluru",
+      "insurance": "Zero-Dep Comprehensive"
+    },
+    {
+      "id": "8",
+      "title": "Hyundai IONIQ 5 India Spec",
+      "brand": "Hyundai",
+      "year": 2023,
+      "price": 3690000,
+      "category": "Electric",
+      "fuelType": "Electric",
+      "transmission": "Single-Speed RWD",
+      "mileage": "12,800 km",
+      "horsepower": 214,
+      "color": "Atlas White",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyundai_Ioniq_5.jpg?width=900",
+      "description": "Executive-owned IONIQ 5 with 800V ultra-fast charging (10-80% in 18 mins), 631 km ARAI range, and pristine matte finish.",
+      "reviews": [],
+      "colorHex": "#f1f5f9",
+      "ownership": "1st Owner",
+      "registration": "MH-02 Mumbai",
+      "insurance": "Zero-Dep Comprehensive"
+    },
+    {
+      "id": "9",
+      "title": "Maruti Suzuki Grand Vitara Alpha+",
+      "brand": "Maruti Suzuki",
+      "year": 2023,
+      "price": 1560000,
+      "category": "SUV",
+      "fuelType": "Hybrid",
+      "transmission": "e-CVT Strong Hybrid",
+      "mileage": "22,900 km",
+      "horsepower": 114,
+      "color": "Arctic White",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/2022_Maruti_Suzuki_Grand_Vitara_Zeta_Smart_Hybrid_(India)_front_view.jpg?width=900",
+      "description": "Single-owner NEXA certified strong-hybrid SUV delivering 27.97 km/l mileage, head-up display, and ventilated front seats.",
+      "reviews": [
+        {
+          "reviewerName": "Rajesh Gupta",
+          "rating": 5,
+          "comment": "Fuel bills dropped by half thanks to EV mode in bumper-to-bumper traffic."
+        }
+      ],
+      "colorHex": "#f8fafc",
+      "ownership": "1st Owner",
+      "registration": "DL-01 New Delhi",
+      "insurance": "Comprehensive"
+    },
+    {
+      "id": "10",
+      "title": "Kia Seltos X-Line 1.5 Turbo",
+      "brand": "Kia",
+      "year": 2024,
+      "price": 1715000,
+      "category": "SUV",
+      "fuelType": "Petrol",
+      "transmission": "7-Speed DCT Automatic",
+      "mileage": "10,300 km",
+      "horsepower": 158,
+      "color": "Intense Red",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Kia_Seltos_2024.jpg?width=900",
+      "description": "Low-mileage factory matte-finished SUV featuring 18-inch crystal-cut alloys, Level-2 ADAS, and dual-zone climate control.",
+      "reviews": [],
+      "colorHex": "#b91c1c",
+      "ownership": "1st Owner",
+      "registration": "TS-09 Hyderabad",
+      "insurance": "Zero-Dep Comprehensive"
+    },
+    {
+      "id": "11",
+      "title": "Honda City e:HEV ZX Hybrid",
+      "brand": "Honda",
+      "year": 2023,
+      "price": 1625000,
+      "category": "Sedan",
+      "fuelType": "Hybrid",
+      "transmission": "e-CVT Automatic",
+      "mileage": "19,100 km",
+      "horsepower": 125,
+      "color": "Radiant Red Metallic",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/2022_Honda_City_ZX_i-VTEC_(India)_front_view.jpg?width=900",
+      "description": "Chauffeur-driven self-charging hybrid executive sedan with 27.13 km/l efficiency and Honda Sensing ADAS suite.",
+      "reviews": [
+        {
+          "reviewerName": "Siddharth Rao",
+          "rating": 5,
+          "comment": "Effortlessly smooth i-VTEC hybrid powertrain and great rear legroom."
+        }
+      ],
+      "colorHex": "#dc2626",
+      "ownership": "1st Owner",
+      "registration": "KL-07 Kochi",
+      "insurance": "Comprehensive"
+    },
+    {
+      "id": "12",
+      "title": "Skoda Slavia Monte Carlo 1.5 TSI",
+      "brand": "Skoda",
+      "year": 2023,
+      "price": 1485000,
+      "category": "Sedan",
+      "fuelType": "Petrol",
+      "transmission": "7-Speed DSG Automatic",
+      "mileage": "16,700 km",
+      "horsepower": 148,
+      "color": "Tornado Red",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/2021_%C5%A0koda_Slavia_1.5_TSI_Style_(India)_front_view.png?width=900",
+      "description": "Single-owner European-engineered sedan with active cylinder deactivation, 5-star Global NCAP safety, and razor-sharp DSG performance.",
+      "reviews": [
+        {
+          "reviewerName": "Meera Krishnan",
+          "rating": 5,
+          "comment": "Best-in-class highway dynamics and solid European build."
+        }
+      ],
+      "colorHex": "#dc2626",
+      "ownership": "1st Owner",
+      "registration": "GJ-01 Ahmedabad",
+      "insurance": "Zero-Dep Comprehensive"
+    },
+    {
+      "id": "13",
+      "title": "Volkswagen Virtus GT Plus Sport",
+      "brand": "Volkswagen",
+      "year": 2023,
+      "price": 1540000,
+      "category": "Sedan",
+      "fuelType": "Petrol",
+      "transmission": "7-Speed DSG Automatic",
+      "mileage": "14,900 km",
+      "horsepower": 148,
+      "color": "Candy White",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/2023_Volkswagen_Virtus_Topline_front_20230520.jpg?width=900",
+      "description": "Enthusiast-maintained 1.5L TSI EVO sedan with 179mm Indian ground clearance, red ambient lighting, and blacked-out GT styling.",
+      "reviews": [],
+      "colorHex": "#f1f5f9",
+      "ownership": "1st Owner",
+      "registration": "MH-04 Thane",
+      "insurance": "Zero-Dep Comprehensive"
+    },
+    {
+      "id": "14",
+      "title": "BMW M340i xDrive LCI",
+      "brand": "BMW",
+      "year": 2023,
+      "price": 5990000,
+      "category": "Sports",
+      "fuelType": "Petrol",
+      "transmission": "8-Speed Steptronic Sport AWD",
+      "mileage": "11,200 km",
+      "horsepower": 374,
+      "color": "Portimao Blue",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_BMW_M340i_xDrive.jpg?width=900",
+      "description": "BMW Premium Selection certified performance sedan with 3.0L TwinPower Turbo inline-six, 0-100 km/h in 4.4s, and M Sport differential.",
+      "reviews": [
+        {
+          "reviewerName": "Kabir Malhotra",
+          "rating": 5,
+          "comment": "The B58 straight-six is pure perfection on Indian expressways."
+        }
+      ],
+      "colorHex": "#1d4ed8",
+      "ownership": "1st Owner",
+      "registration": "MH-01 Mumbai",
+      "insurance": "Zero-Dep Comprehensive"
+    },
+    {
+      "id": "15",
+      "title": "Mercedes-AMG C43 4MATIC",
+      "brand": "Mercedes-Benz",
+      "year": 2023,
+      "price": 7650000,
+      "category": "Sports",
+      "fuelType": "Hybrid",
+      "transmission": "9-Speed AMG SPEEDSHIFT MCT",
+      "mileage": "9,400 km",
+      "horsepower": 402,
+      "color": "Obsidian Black Metallic",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-AMG_C_43_(W206)_IMG_8209.jpg?width=900",
+      "description": "Single-owner AMG performance sedan featuring Formula-1 derived electric exhaust-gas turbocharger and rear-axle steering.",
+      "reviews": [],
+      "colorHex": "#0f172a",
+      "ownership": "1st Owner",
+      "registration": "DL-08 New Delhi",
+      "insurance": "Zero-Dep Comprehensive"
+    },
+    {
+      "id": "16",
+      "title": "Porsche 911 Carrera India Spec",
+      "brand": "Porsche",
+      "year": 2022,
+      "price": 15400000,
+      "category": "Sports",
+      "fuelType": "Petrol",
+      "transmission": "8-Speed PDK Automatic",
+      "mileage": "7,800 km",
+      "horsepower": 388,
+      "color": "Jet Black Metallic",
+      "thumbnail": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80",
+      "description": "Collector-kept rear-engine sports coupe configured with front-axle lift system for Indian speed breakers and Sport Chrono package.",
+      "reviews": [
+        {
+          "reviewerName": "Arjun Kapoor",
+          "rating": 5,
+          "comment": "Front-axle lift makes it genuinely usable in Bangalore and Mumbai."
+        }
+      ],
+      "colorHex": "#090d16",
+      "ownership": "1st Owner",
+      "registration": "KA-01 Bengaluru",
+      "insurance": "Zero-Dep Comprehensive"
+    },
+    {
+      "id": "17",
+      "title": "Toyota Hilux High 4x4 AT",
+      "brand": "Toyota",
+      "year": 2023,
+      "price": 2980000,
+      "category": "Truck",
+      "fuelType": "Petrol",
+      "transmission": "6-Speed Automatic 4x4",
+      "mileage": "17,300 km",
+      "horsepower": 201,
+      "color": "Super White",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Toyota_Hilux_2.8_GR_Sport_4x4_2024_(cropped).jpg?width=900",
+      "description": "Clean-title 4x4 lifestyle pickup truck with 700mm water-wading capacity, electronic diff lock, and dual-zone AC.",
+      "reviews": [
+        {
+          "reviewerName": "Anna",
+          "rating": 5,
+          "comment": "Vehicle is good and very comfortable"
+        }
+      ],
+      "colorHex": "#f1f5f9",
+      "ownership": "1st Owner",
+      "registration": "PB-10 Ludhiana",
+      "insurance": "Zero-Dep Comprehensive"
+    },
+    {
+      "id": "18",
+      "title": "Isuzu D-Max V-Cross Prestige 4x4",
+      "brand": "Isuzu",
+      "year": 2023,
+      "price": 2190000,
+      "category": "Truck",
+      "fuelType": "Petrol",
+      "transmission": "6-Speed Automatic 4WD",
+      "mileage": "23,600 km",
+      "horsepower": 161,
+      "color": "Valencia Orange",
+      "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/2024_Isuzu_D-Max_(third_generation)_GIMS_2024_1X7A2056.jpg?width=900",
+      "description": "Adventure-ready Indian lifestyle pickup with shift-on-the-fly 4WD, 6 airbags, traction control, and full dealership service log.",
+      "reviews": [
+        {
+          "reviewerName": "Devendra Joshi",
+          "rating": 5,
+          "comment": "Built like a tank for Ladakh expeditions and weekend camping."
+        }
+      ],
+      "colorHex": "#ea580c",
+      "ownership": "1st Owner",
+      "registration": "RJ-14 Jaipur",
+      "insurance": "Comprehensive"
+    }
+  ],
+  "garage": [],
+  "bookings": [],
+  "testDrives": [],
+  "orders": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
